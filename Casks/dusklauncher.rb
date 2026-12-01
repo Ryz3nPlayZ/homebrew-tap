@@ -1,9 +1,9 @@
 cask "dusklauncher" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.50"
-  sha256 arm:   "630955c3c5c5a3bd819b2eb180eb79d0ac469d5bab0c4e1a3b0d8f172d5482d6",
-         intel: "f77d1c1a7e27c2359388519da4f800dcc4e34916567d12d9241d134d9fb3c9ed"
+  version "0.7.51"
+  sha256 arm:   "927a4bad31cd25de5b7ada61fd39a478dc40c29fc34c141eaa0e2e4f5fd67fc7",
+         intel: "158365afa3efd63ed0e61c59a758f322b30c8a2c9079d9c20f29435fc49de9e0"
 
   url "https://github.com/ryz3nplayz/dusklauncher/releases/download/v#{version}/DuskLauncher_#{version}_#{arch}.dmg"
   name "DuskLauncher"
