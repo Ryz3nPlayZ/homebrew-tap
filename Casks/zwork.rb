@@ -1,6 +1,6 @@
 cask "zwork" do
-  version "0.8.2"
-  sha256 "fde9c4165a45e90b1cd679996438440aa9b25856735ea2c015685ac226542eff"
+  version "0.8.3"
+  sha256 "602ef4ef56138c269a8c966079d68a786dd31050b3315f58853c7692c2f699d6"
 
   url "https://github.com/Ryz3nPlayZ/zWork/releases/download/v#{version}/zWork-macos-universal.dmg",
       verified: "github.com/Ryz3nPlayZ/zWork/"
